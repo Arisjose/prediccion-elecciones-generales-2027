@@ -1,8 +1,9 @@
 # 🗳️ Nowcasting Electoral España 2027: Arquitectura Híbrida de Inferencia Estadística e Ingesta Tri-Fuente (Python & R)
 
-[![Engine](https://shields.io)]()
-[![API](https://shields.io)]()
-[![Status](https://shields.io)]()
+![Engine](https://shields.io)
+![API](https://shields.io)
+![Metodología](https://shields.io)
+
 
 ## 📋 Visión General del Proyecto
 De acuerdo con los plazos constitucionales españoles, las próximas **Elecciones Generales se celebrarán a mediados de 2027**. Este repositorio no es un ejercicio académico redundante; es un **motor analítico de nivel de producción** diseñado para mitigar los sesgos endémicos de las encuestas tradicionales mediante la fusión de tres fuentes de datos heterogéneas y la aplicación de inferencia estadística clásica rigurosa.
