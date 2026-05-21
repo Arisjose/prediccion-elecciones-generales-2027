@@ -1,4 +1,5 @@
-# 🗳️ Nowcasting Electoral España 2027: Arquitectura Híbrida de Inferencia Estadística e Ingesta Tri-Fuente (Python & R)
+# 🗳️ prediccion-elecciones-generales-2027: Arquitectura Híbrida de Inferencia Estadística e Ingesta Tri-Fuente (Python & R)
+
 
 
 > **Core Stack:** Python (FastAPI, Statsmodels) & R (Tidyverse, Ggplot2)  
